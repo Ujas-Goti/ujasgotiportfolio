@@ -16,7 +16,7 @@ export const contact = {
 
 export const availability = "Open to relocation · Available January 2027";
 
-export const intro = `I graduated from Cal State East Bay in December 2026 with a B.S. in Computer Science. I work across backend, full stack, and AI: APIs and databases, web apps, LLMs, and neural networks. I'm president of GDG on Campus at CSUEB and co-founded HackHayward.`;
+export const intro = `I graduated from Cal State East Bay in December 2026 with a B.S. in Computer Science. I work across backend, full stack, and AI: APIs and databases, web apps, LLMs, and neural networks. I was president of GDG on Campus at CSUEB and co-founded HackHayward.`;
 
 export const techStack = {
   languages: ["Python", "Java", "C#", "TypeScript", "JavaScript", "SQL", "C++ (coursework)"],
@@ -328,8 +328,8 @@ export const workshops = [
 export const leadership = [
   {
     role: "President",
-    company: "Google Developer Groups on Campus, CSU East Bay",
-    duration: "August 2024 – Present",
+    company: "GDG on Campus, CSUEB",
+    duration: "August 2024 – December 2026",
     location: "Hayward, CA",
     icon: gdgLogo,
     url: "https://gdg.community.dev/gdg-on-campus-california-state-university-east-bay-hayward-united-states/",
