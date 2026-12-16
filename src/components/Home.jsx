@@ -201,7 +201,7 @@ const Home = () => {
                         {item.duration}
                       </p>
                     </div>
-                    <BulletList points={item.points} />
+                    {item.points.length > 0 && <BulletList points={item.points} />}
                   </div>
                 </div>
               </article>
