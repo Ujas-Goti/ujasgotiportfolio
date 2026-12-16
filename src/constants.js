@@ -258,8 +258,26 @@ export const projects = [
 
 export const workshops = [
   {
+    title: "GMIS CAHSI Machine Learning Workshop",
+    org: "GDG on Campus, CSUEB",
+    date: "September 16–19, 2026",
+    points: [
+      "Co-led a hands-on Gemini workshop at the GMIS CAHSI conference in Albuquerque for 500 attendees.",
+      "Taught it with Dr. Lynne Grewe, Nidhi Prajapati, Chanpreet Singh, Shane Reyes, and Sarmad Habib.",
+    ],
+  },
+  {
+    title: "Mastering Google ADK: From Concept to Production",
+    org: "GDG on Campus, CSUEB",
+    date: "September 8, 2026",
+    points: [
+      "Taught this session myself at the CORE on campus. 40 people came.",
+      "Hands-on: build an application with Google's Agent Development Kit, from the idea to something you can run.",
+    ],
+  },
+  {
     title: "Introduction to Google ADK",
-    org: "Google Developer Groups, CSU East Bay",
+    org: "GDG on Campus, CSUEB",
     date: "November 2025",
     points: [
       "Taught 20+ students across 7 sessions on building agents with Google's Agent Development Kit and the Gemini API.",
@@ -268,7 +286,7 @@ export const workshops = [
   },
   {
     title: "Machine learning with TensorFlow",
-    org: "CAHSI GMIS 2025, with Professor Lynne Grewe",
+    org: "CAHSI GMIS 2025, with Dr. Lynne Grewe",
     date: "October 2025",
     points: [
       "Co-taught a TensorFlow and Colab session on image classification for 200+ attendees.",
@@ -286,8 +304,8 @@ export const leadership = [
     url: "https://gdg.community.dev/gdg-on-campus-california-state-university-east-bay-hayward-united-states/",
     points: [
       "Grew the chapter from 300 to 570 members and ran 11 workshops of about 40–50 people each.",
-      "Taught a 7-session Google ADK workshop on building agents to 20+ students.",
-      "Co-taught a TensorFlow session for 200+ attendees at CAHSI GMIS 2025.",
+      "Taught a 7-session Google ADK workshop, then a campus session of Mastering Google ADK for 40 people in September 2026.",
+      "Co-led the GMIS CAHSI machine learning workshop in Albuquerque in September 2026 for 500 attendees.",
     ],
   },
   {
