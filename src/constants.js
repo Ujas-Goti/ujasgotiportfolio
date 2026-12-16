@@ -16,7 +16,7 @@ export const contact = {
 
 export const availability = "Open to relocation · Available January 2027";
 
-export const intro = `I study computer science at Cal State East Bay and finish in December 2026. Most of what I build is Python: APIs, PostgreSQL, and work that moves to Kafka when it doesn't need to finish inside the request. I also run the campus Google Developer Group and co-founded HackHayward.`;
+export const intro = `I graduated from Cal State East Bay in December 2026 with a B.S. in Computer Science. I work across backend, full stack, and AI: APIs and databases, web apps, LLMs, and neural networks. I'm president of GDG on Campus at CSUEB and co-founded HackHayward.`;
 
 export const techStack = {
   languages: ["Python", "Java", "C#", "TypeScript", "JavaScript", "SQL", "C++ (coursework)"],

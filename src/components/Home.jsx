@@ -53,7 +53,7 @@ const Home = () => {
       <header className="max-w-5xl mx-auto px-5 pt-12 pb-6 sm:pt-20">
         <div className="grid md:grid-cols-[1fr_280px] gap-10 items-center">
           <div>
-            <p className="kicker">Python backend</p>
+            <p className="kicker">Software engineer</p>
             <h1 className="display text-5xl sm:text-7xl mt-3">{name}</h1>
             <p className="mt-5 text-lg leading-relaxed max-w-xl" style={{ color: "var(--muted)" }}>
               {intro}
