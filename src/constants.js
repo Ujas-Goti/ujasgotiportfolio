@@ -20,10 +20,11 @@ export const intro = `I graduated from Cal State East Bay in December 2026 with 
 
 export const techStack = {
   languages: ["Python", "Java", "C#", "TypeScript", "JavaScript", "SQL", "C++ (coursework)"],
-  backend: ["FastAPI", "Flask", "Express", "PostgreSQL", "MySQL", "MongoDB", "pgvector", "Redis", "Kafka", "PHP"],
-  ai: ["PyTorch", "embeddings", "OpenAI API", "Gemini API", "Claude API", "Google ADK", "Cursor"],
-  frontend: ["React", "Next.js"],
-  infrastructure: ["Docker", "Kubernetes", "Linux", "Git", "CI/CD"],
+  backend: ["FastAPI", "Flask", "Express", "gRPC", "PostgreSQL", "MySQL", "MongoDB", "pgvector", "Redis", "Kafka", "PHP", "Prisma"],
+  ai: ["PyTorch", "RAG", "embeddings", "OpenAI API", "Gemini API", "Claude API", "Hugging Face", "Google ADK", "Cursor"],
+  frontend: ["React", "Next.js", "Tailwind"],
+  observability: ["Sentry", "Prometheus", "Grafana", "OpenTelemetry"],
+  infrastructure: ["Docker", "Kubernetes", "Linux", "GitHub Actions", "CI/CD"],
 };
 
 export const experiences = [

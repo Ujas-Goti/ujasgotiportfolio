@@ -21,6 +21,7 @@ const stackLabels = {
   backend: "Backend and data",
   ai: "AI",
   frontend: "Frontend",
+  observability: "Observability",
   infrastructure: "Infrastructure",
 };
 
