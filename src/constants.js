@@ -6,8 +6,6 @@ import kitLogo from "./assets/KIT.jpeg";
 export const name = "Ujas Goti";
 
 export const contact = {
-  phoneUS: "+1 510 453 7948",
-  phoneIN: "+91 97274 01954",
   email: "ujaskgoti@gmail.com",
   linkedin: "https://www.linkedin.com/in/ujas-goti/",
   github: "https://github.com/Ujas-Goti",

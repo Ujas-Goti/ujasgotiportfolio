@@ -61,19 +61,16 @@ const Home = () => {
             </p>
             <p className="mt-4 text-sm font-medium">{availability}</p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <a className="btn btn-primary" href={contact.github} target="_blank" rel="noopener noreferrer">
+              <a className="btn btn-ghost" href={contact.github} target="_blank" rel="noopener noreferrer">
                 GitHub
               </a>
               <a className="btn btn-ghost" href={contact.linkedin} target="_blank" rel="noopener noreferrer">
                 LinkedIn
               </a>
               <a className="btn btn-ghost" href={`mailto:${contact.email}`}>
-                {contact.email}
+                Email
               </a>
             </div>
-            <p className="mt-4 text-sm" style={{ color: "var(--muted)" }}>
-              {contact.phoneUS} · {contact.phoneIN}
-            </p>
           </div>
           <img src={portrait} alt="Ujas Goti" className="portrait mx-auto" />
         </div>
