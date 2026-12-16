@@ -19,8 +19,8 @@ export const availability = "Open to relocation · Available January 2027";
 export const intro = `I study computer science at Cal State East Bay and finish in December 2026. Most of what I build is Python: APIs, PostgreSQL, and work that moves to Kafka when it doesn't need to finish inside the request. I also run the campus Google Developer Group and co-founded HackHayward.`;
 
 export const techStack = {
-  languages: ["Python", "Java", "TypeScript", "JavaScript", "SQL", "C++ (coursework)"],
-  backend: ["FastAPI", "PostgreSQL", "pgvector", "Redis", "Kafka", "REST APIs", "Cypher"],
+  languages: ["Python", "Java", "C#", "TypeScript", "JavaScript", "SQL", "C++ (coursework)"],
+  backend: ["FastAPI", "Flask", "PostgreSQL", "pgvector", "Redis", "Kafka", "REST APIs", "Cypher"],
   ai: ["PyTorch", "embeddings", "OpenAI API", "Gemini API", "Claude API", "Google ADK", "Cursor"],
   frontend: ["React", "Next.js"],
   infrastructure: ["Docker", "Kubernetes", "Linux", "Git", "CI/CD"],
@@ -128,6 +128,132 @@ export const projects = [
     ],
     git: "https://github.com/Ujas-Goti/CS401_Group-4_Communications_System",
     technologies: ["Java", "TCP", "Concurrency"],
+  },
+  {
+    title: "Loadout",
+    when: "CS 351",
+    stack: "React, Vite, Bootstrap",
+    summary: "A storefront for gaming gear. I used Cursor for setup and boilerplate, then changed the shop, products, and cart myself.",
+    points: [
+      "React store with product browsing, a cart, and account checks. No store theme. Bootstrap for layout.",
+    ],
+    git: "https://github.com/Ujas-Goti/Loadout",
+    technologies: ["React", "Vite", "Bootstrap"],
+  },
+  {
+    title: "AI Agent Automation Tool",
+    when: "Personal project",
+    stack: "Python, Flask, Gemini",
+    summary: "A Flask app that answers questions from documents by retrieving matching text first.",
+    points: [
+      "It pulls matching chunks from the documents, then sends those to Gemini for the answer.",
+    ],
+    git: "https://github.com/Ujas-Goti/AI-agent-tool",
+    technologies: ["Python", "Flask", "Gemini"],
+  },
+  {
+    title: "Google ADK Experiments",
+    when: "2025",
+    stack: "Python, Google ADK, Gemini",
+    summary: "Small experiments with Google's Agent Development Kit, from the same material I later taught in the campus workshop.",
+    points: [
+      "Agent setup, Gemini calls, and tool use. These are exercises, not a production agent.",
+    ],
+    git: "https://github.com/Ujas-Goti/GoogleADK",
+    technologies: ["Python", "Google ADK", "Gemini"],
+  },
+  {
+    title: "HackHayward Website",
+    when: "2024 – 2025",
+    stack: "React",
+    summary: "The site for the hackathon: schedule, sponsors, and event info.",
+    points: ["Live at hackhayward.org."],
+    git: "https://github.com/Ujas-Goti/HackHayward-Website",
+    live: "https://www.hackhayward.org/",
+    technologies: ["React"],
+  },
+  {
+    title: "DilemmaSimWeb",
+    when: "2025",
+    stack: "JavaScript, HTML, CSS",
+    summary: "A small web simulation where the next screen depends on the choice you make.",
+    points: ["Branching decisions and a simple page flow."],
+    git: "https://github.com/Ujas-Goti/DilemmaSimWeb",
+    technologies: ["JavaScript", "HTML", "CSS"],
+  },
+  {
+    title: "obbs-main",
+    when: "2025",
+    stack: "Java",
+    summary: "A Java backend split into services, written as systems practice.",
+    points: ["Service-style structure for data handling and workflows."],
+    git: "https://github.com/Ujas-Goti/obbs-main",
+    technologies: ["Java"],
+  },
+  {
+    title: "Weaviate retrieval exercises",
+    when: "2025",
+    stack: "Python, Weaviate",
+    summary: "Exercises from Restack's curriculum: embeddings, semantic search, and retrieval.",
+    points: ["Vector search practice, not a shipped product."],
+    git: "https://github.com/Ujas-Goti/restack_weaviate_curriculum",
+    technologies: ["Python", "Weaviate"],
+  },
+  {
+    title: "COVID-19 vaccine registration",
+    when: "Diploma",
+    stack: "ASP.NET, C#, SQL Server",
+    summary: "A registration site for tracking vaccine sign-ups, with charts and email notices.",
+    points: ["School project. Reporting used Google Charts. Mail went out through the Gmail API."],
+    git: "https://github.com/Ujas-Goti/Diploma_PHP_MiniProject_COVID19_Vaccine_Registration_Site",
+    technologies: ["C#", "ASP.NET", "SQL Server"],
+  },
+  {
+    title: "Realtime attendance manager",
+    when: "Diploma",
+    stack: "Java, Android, Firebase",
+    summary: "An Android app for taking attendance and syncing it with Firebase.",
+    points: ["Class lists and live updates from Firebase."],
+    git: "https://github.com/Ujas-Goti/Diploma_Android_Realtime_Attendance_Manager",
+    technologies: ["Java", "Android", "Firebase"],
+  },
+  {
+    title: "PcBuild.com",
+    when: "Diploma",
+    stack: "JavaScript, HTML, CSS",
+    summary: "A small site for picking PC parts and seeing a running price.",
+    points: ["Part lists and a total that updates as you add components."],
+    git: "https://github.com/Ujas-Goti/Diploma-Mini-Project-PcBuild.com",
+    technologies: ["JavaScript", "HTML", "CSS"],
+  },
+  {
+    title: "Student analytics dashboard",
+    when: "Diploma final year",
+    stack: "ASP.NET, C#, SQL Server",
+    summary: "A dashboard for looking at student records, with charts on top of SQL Server.",
+    points: ["Full-stack school project. This is where the C# work is."],
+    git: "https://github.com/Ujas-Goti/Diploma-Final-Year-Project",
+    technologies: ["C#", "ASP.NET", "SQL Server"],
+  },
+];
+
+export const workshops = [
+  {
+    title: "Introduction to Google ADK",
+    org: "Google Developer Groups, CSU East Bay",
+    date: "November 2025",
+    points: [
+      "Taught 20+ students across 7 sessions on building agents with Google's Agent Development Kit and the Gemini API.",
+      "Covered workflow agents, tool use, and getting an agent running from a Gemini key.",
+    ],
+  },
+  {
+    title: "Machine learning with TensorFlow",
+    org: "CAHSI GMIS 2025, with Professor Lynne Grewe",
+    date: "October 2025",
+    points: [
+      "Co-taught a TensorFlow and Colab session on image classification for 200+ attendees.",
+    ],
   },
 ];
 

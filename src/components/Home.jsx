@@ -7,6 +7,7 @@ import {
   leadership,
   education,
   certifications,
+  workshops,
   intro,
   availability,
   contact,
@@ -77,7 +78,7 @@ const Home = () => {
         </div>
       </header>
 
-      <Section id="work" kicker="Work" title="Jobs">
+      <Section id="work" kicker="Work" title="Experience">
         <div className="space-y-5">
           {experiences.map((job, i) => (
             <Reveal key={job.company} delay={i * 60}>
@@ -161,6 +162,27 @@ const Home = () => {
           </div>
         </Reveal>
       </section>
+
+      <Section id="workshops" kicker="Teaching" title="Workshops">
+        <div className="space-y-5">
+          {workshops.map((workshop, i) => (
+            <Reveal key={workshop.title} delay={i * 60}>
+              <article className="card p-6 sm:p-7">
+                <div className="flex flex-col sm:flex-row sm:justify-between gap-1">
+                  <h3 className="text-xl font-semibold">{workshop.title}</h3>
+                  <p className="text-sm" style={{ color: "var(--muted)" }}>
+                    {workshop.date}
+                  </p>
+                </div>
+                <p className="mt-1" style={{ color: "var(--green)" }}>
+                  {workshop.org}
+                </p>
+                <BulletList points={workshop.points} />
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </Section>
 
       <Section id="leadership" kicker="Leadership" title="Outside of class">
         <div className="space-y-5">

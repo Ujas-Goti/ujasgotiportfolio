@@ -3,6 +3,7 @@ import React, { useState } from "react";
 const links = [
   { id: "work", label: "Work" },
   { id: "projects", label: "Projects" },
+  { id: "workshops", label: "Workshops" },
   { id: "leadership", label: "Leadership" },
   { id: "education", label: "Education" },
 ];
