@@ -27,7 +27,7 @@ export const techStack = {
 
 export const experiences = [
   {
-    role: "Python Backend Engineer",
+    role: "Python Backend Engineer (Contract)",
     company: "NEU Infotech",
     duration: "June 2025 – May 2026",
     location: "Remote",
