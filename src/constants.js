@@ -29,7 +29,8 @@ export const experiences = [
   {
     role: "Python Backend Engineer (Contract)",
     company: "NEU Infotech",
-    duration: "June 2025 – May 2026",
+    url: "https://www.neuinfotech.com/",
+    duration: "February 2025 – May 2026",
     location: "Remote",
     points: [
       "Backend engineer on a small team building a new product in stealth. Most of my work was Python services on PostgreSQL.",

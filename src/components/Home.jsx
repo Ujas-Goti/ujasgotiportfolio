@@ -88,7 +88,13 @@ const Home = () => {
                     )}
                     <div>
                       <h3 className="text-xl font-semibold">{job.role}</h3>
-                      <p style={{ color: "var(--green)" }}>{job.company}</p>
+                      {job.url ? (
+                        <a href={job.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--green)" }}>
+                          {job.company}
+                        </a>
+                      ) : (
+                        <p style={{ color: "var(--green)" }}>{job.company}</p>
+                      )}
                     </div>
                   </div>
                   <p className="text-sm sm:text-right" style={{ color: "var(--muted)" }}>
