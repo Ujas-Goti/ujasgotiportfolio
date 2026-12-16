@@ -236,7 +236,7 @@ const Home = () => {
           ))}
         </div>
 
-        <div className="mt-5">
+        <div className="mt-5 space-y-5">
           {certifications.map((cert) => (
             <Reveal key={cert.title}>
               <article className="card p-6">
@@ -250,9 +250,11 @@ const Home = () => {
                   {cert.issuer}
                 </p>
                 {cert.courses?.length > 0 && (
-                  <p className="mt-3 text-sm leading-relaxed" style={{ color: "var(--muted)" }}>
-                    {cert.courses.join(" · ")}
-                  </p>
+                  <ul className="mt-3 space-y-1 text-sm leading-relaxed" style={{ color: "var(--muted)" }}>
+                    {cert.courses.map((course) => (
+                      <li key={course}>{course}</li>
+                    ))}
+                  </ul>
                 )}
                 {(cert.file || cert.verify) && (
                   <div className="mt-4 flex flex-wrap gap-3">

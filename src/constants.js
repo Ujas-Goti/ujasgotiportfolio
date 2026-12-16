@@ -352,6 +352,7 @@ export const certifications = [
     title: "Introduction to Generative AI Learning Path",
     issuer: "Google Cloud",
     date: "August 2024",
+    verify: "https://www.coursera.org/account/accomplishments/specialization/FIFZR0TGWWLV",
     courses: [
       "Introduction to Generative AI",
       "Introduction to Large Language Models",
