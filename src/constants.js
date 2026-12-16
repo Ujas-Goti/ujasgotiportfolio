@@ -342,6 +342,13 @@ export const education = [
 
 export const certifications = [
   {
+    title: "AI Literacy",
+    issuer: "IBM SkillsBuild",
+    date: "November 26, 2026",
+    file: `${process.env.PUBLIC_URL}/AI-Literacy-IBM-SkillsBuild.pdf`,
+    verify: "https://www.credly.com/go/aLu5bMpv",
+  },
+  {
     title: "Introduction to Generative AI Learning Path",
     issuer: "Google Cloud",
     date: "August 2024",

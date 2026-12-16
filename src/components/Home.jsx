@@ -249,9 +249,25 @@ const Home = () => {
                 <p className="mt-1" style={{ color: "var(--green)" }}>
                   {cert.issuer}
                 </p>
-                <p className="mt-3 text-sm leading-relaxed" style={{ color: "var(--muted)" }}>
-                  {cert.courses.join(" · ")}
-                </p>
+                {cert.courses?.length > 0 && (
+                  <p className="mt-3 text-sm leading-relaxed" style={{ color: "var(--muted)" }}>
+                    {cert.courses.join(" · ")}
+                  </p>
+                )}
+                {(cert.file || cert.verify) && (
+                  <div className="mt-4 flex flex-wrap gap-3">
+                    {cert.file && (
+                      <a className="btn btn-ghost !py-2 !px-4 !text-sm" href={cert.file} target="_blank" rel="noopener noreferrer">
+                        Certificate
+                      </a>
+                    )}
+                    {cert.verify && (
+                      <a className="btn btn-ghost !py-2 !px-4 !text-sm" href={cert.verify} target="_blank" rel="noopener noreferrer">
+                        Verify
+                      </a>
+                    )}
+                  </div>
+                )}
               </article>
             </Reveal>
           ))}
